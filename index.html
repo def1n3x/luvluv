@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Для моего котёнка🐾</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="japanese-symbol">愛</div>
+        
+        <h1>Для моего котёнка🐾</h1>
+        
+        <div class="apology-section" id="apology1">
+            <div class="japanese-text">子猫ちゃん、このページは君のために作ったんだ！</div>
+            <div class="translation">Котенок, эту страницу я сделал для тебя! 💝</div>
+        </div>
+
+        <div class="flower" id="flower1">🌸</div>
+
+        <div class="apology-section" id="apology2">
+            <div class="japanese-text">こんなことする考えも今までなかったけど、試してみようと思ったんだ。君が日本のテーマや文化全体をどれだけ愛しているか知っているから、このウェブページをそのスタイルでデザインしたんだ ✨</div>
+            <div class="translation">Никогда не приходило мыслей делать такое, но решил попробовать, мне кажется это необычным. Я знаю как ты любишь японскую тематику и всю японскую культуру, поэтому страница сайта оформлена в этом стиле 🌸</div>
+        </div>
+
+        <div class="apology-section" id="apology3">
+            <div class="japanese-text">朝、悪い態度を取ってごめんね 🥺</div>
+            <div class="translation">Ты прости меня, что я повел себя плохо утром 🙏</div>
+        </div>
+
+        <div class="flower" id="flower4">💮</div>
+
+        <div class="apology-section" id="apology4">
+            <div class="japanese-text">これからは、君がそんなこと好きじゃないってわかったから気をつけるよ 💫</div>
+            <div class="translation">Впредь буду знать, что тебе такое не нравится ✨</div>
+        </div>
+
+        <div class="apology-section" id="apology5">
+            <div class="japanese-text">昨日のことも謝ってね。真っ先に君に全部伝えたかったんだ、それから君の話を聞きたかったんだ 🌈</div>
+            <div class="translation">За вчера ты тоже извини. Очень хотелось тебе рассказать все в первую очередь, а потом уже послушать тебя 💖</div>
+        </div>
+
+        <button class="button" onclick="showDeepApology()">Читать дальше</button>
+
+        <div id="deepApology" class="hidden">
+            <div class="apology-section" id="apology6">
+                <div class="japanese-text">ただ、君が最初に話すことを約束してくれない？そうすればまた君を傷つけずに済むから 🕊️</div>
+                <div class="translation">Давай просто договоримся на том, что ты будешь первой рассказывать, дабы я опять тебя этим не обидел 🌟</div>
+            </div>
+
+            <div class="apology-section" id="apology7">
+                <div class="japanese-text">話の途中で遮ってしまってごめんね。君がどれだけ嫌がるか知っているから、私たちの関係を修復するための素晴らしい案を提案するんだ 🌸</div>
+                <div class="translation">Что начал первым и не закончив, перебил тебя. Я знаю, как тебе не приятно, поэтому и предлагаю отличный вариант, чтобы уладить наши отношения 💞</div>
+            </div>
+
+            <div class="flower" id="flower2">🎋</div>
+
+            <div class="apology-section" id="apology8">
+                <div class="japanese-text">君をすごく愛しているよ、君の猫から 🐱💕</div>
+                <div class="translation">Люблю тебя очень сильно, твой кот 😻🐾</div>
+            </div>
+
+            <div class="response-section">
+                <button class="button" onclick="acceptApology()">Прощаю тебя 💝</button>
+                <button class="button" onclick="showFinalApology()">Ещё немного...</button>
+            </div>
+        </div>
+
+        <div id="finalApology" class="hidden">
+            <div class="apology-section" id="apology9">
+                <div class="japanese-text">君の笑顔が世界で一番大切なものだ 🌸</div>
+                <div class="translation">Твоя улыбка - самое ценное в моём мире ✨</div>
+            </div>
+            
+            <div class="japanese-symbol">永遠</div>
+            <div class="translation" style="margin-top: 10px;">Навсегда твой</div>
+        </div>
+
+        <div id="accepted" class="hidden">
+            <div class="flower">🎉</div>
+            <div class="japanese-text">ありがとう、許してくれて</div>
+            <div class="translation">Спасибо, что простила меня 💖</div>
+            <div style="margin-top: 20px; font-size: 1.1em; color: #27ae60;">
+                Обещаю быть лучше для тебя! 🌸🐾
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
